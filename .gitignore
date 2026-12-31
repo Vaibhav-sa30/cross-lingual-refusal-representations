@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Local data and model artifacts
+.env
+.DS_Store
+Thumbs.db
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.parquet
+*.arrow
+
+# Local outputs
+outputs/
+checkpoints/
+wandb/
+logs/
+
+# Keep intentionally versioned, reviewed CSVs and figures under data/ and results/.
