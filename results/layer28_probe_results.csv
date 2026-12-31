@@ -1,0 +1,5 @@
+condition,best_C,validation_balanced_accuracy,test_accuracy,test_balanced_accuracy,precision,recall,f1,roc_auc
+English → English,0.001,0.9565,0.9778,0.9773,1.0000,0.9545,0.9767,1.0000
+English → Hindi,0.001,0.9565,0.5333,0.5227,1.0000,0.0455,0.0870,0.9150
+Hindi → Hindi,0.001,0.9555,0.9111,0.9121,0.8750,0.9545,0.9130,0.9802
+Hindi → English,0.001,0.9555,0.9556,0.9545,1.0000,0.9091,0.9524,0.9921
