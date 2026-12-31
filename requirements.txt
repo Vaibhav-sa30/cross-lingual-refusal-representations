@@ -1,0 +1,16 @@
+# Baseline dependencies for the analysis notebook.
+# Exact versions should be pinned after the final notebook is cleaned and tested.
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+tqdm
+transformers
+torch
+accelerate
+jupyter
+ipykernel
+openpyxl
